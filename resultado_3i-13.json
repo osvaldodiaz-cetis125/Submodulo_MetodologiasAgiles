@@ -1,0 +1,16 @@
+{
+  "clave": "3I-13",
+  "grupo": "3°I",
+  "aciertos": 20,
+  "total": 25,
+  "calificacion": 8.0,
+  "fallos": [
+    "registrar",
+    "kanban_cuello",
+    "scrumban_hereda",
+    "scrumban_cuando",
+    "duelo_regla"
+  ],
+  "fecha": "2026-12-08 21:07",
+  "verificacion": "QZ-F055CF"
+}
