@@ -1,0 +1,15 @@
+{
+  "clave": "3I-36",
+  "grupo": "3°I",
+  "aciertos": 21,
+  "total": 25,
+  "calificacion": 8.4,
+  "fallos": [
+    "duplica",
+    "int_input",
+    "len",
+    "while"
+  ],
+  "fecha": "2026-12-10 21:13",
+  "verificacion": "QZ-ABF1D8"
+}
