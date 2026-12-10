@@ -1,0 +1,13 @@
+{
+  "clave": "3I-01",
+  "grupo": "3°I",
+  "aciertos": 23,
+  "total": 25,
+  "calificacion": 9.2,
+  "fallos": [
+    "limite_mayor",
+    "scrum_historia"
+  ],
+  "fecha": "2026-12-10 20:29",
+  "verificacion": "QZ-B262D2"
+}
