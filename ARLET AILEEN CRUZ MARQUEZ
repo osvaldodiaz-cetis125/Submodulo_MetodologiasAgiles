@@ -1,0 +1,14 @@
+{
+"clave": "3I-39",
+  "grupo": "3°I",
+  "aciertos": 22,
+  "total": 25,
+  "calificacion": 8.8,
+  "fallos": [
+    "jugador_monedas",
+    "jugador_nombre",
+    "duelo_regla"
+  ],
+  "fecha": "2026-12-11 21:01",
+  "verificacion": "QZ-51B120"
+}
